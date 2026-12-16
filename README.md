@@ -11,3 +11,7 @@ Sistema de gestióm de inventario para una cocina.
 ## Estado
 En desarollo.
 
+## Funcionalidades previstas 
+- Gestión de ingredientes.
+- Gestióm de proveedores.
+- Control de existencias.
