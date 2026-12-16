@@ -9,9 +9,10 @@ Sistema de gestióm de inventario para una cocina.
 - Git
 
 ## Estado
-En desarollo.
+En desarrollo.
 
 ## Funcionalidades previstas 
 - Gestión de ingredientes.
-- Gestióm de proveedores.
+- Gestión de proveedores.
 - Control de existencias.
+- Alertas de stock mínimo. 
