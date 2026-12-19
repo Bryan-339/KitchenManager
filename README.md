@@ -18,4 +18,7 @@ En desarrollo.
 - Alertas de stock mínimo. 
 
 ## Próxima funcionalidad
-- Gestión completa de ingredientes. 
+- Gestión completa de ingredientes.
+ 
+## Configuración de stock 
+- Stock mínimo: 10 unidades.
