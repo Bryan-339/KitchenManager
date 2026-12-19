@@ -19,3 +19,6 @@ En desarrollo.
 
 ## Próxima funcionalidad
 - Gestión completa de ingredientes. 
+
+## Configuración de stock
+- Stock mínimo: 20 unidades.
