@@ -16,3 +16,6 @@ En desarrollo.
 - Gestión de proveedores.
 - Control de existencias.
 - Alertas de stock mínimo. 
+
+## Próxima funcionalidad
+- Gestión completa de ingredientes. 
